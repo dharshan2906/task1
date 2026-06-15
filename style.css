@@ -1,6 +1,10 @@
 body{
     background-color: cyan;
 }
+nav {
+    display: flex;
+    flex-direction: column;
+}
 @media(min-width:1024px){
     body{
     background-color:hotpink;
@@ -8,13 +12,19 @@ body{
     img {
     width:500px;
     height:300px
-}
-video{
+    }
+
+   video{
     width:200px;
     height:150px;
     padding: 5px;
+    }
+    nav {
+    display: flex;
+    flex-direction: row;
+    }
 }
-}
+
 nav a{
     color:black;
 }
